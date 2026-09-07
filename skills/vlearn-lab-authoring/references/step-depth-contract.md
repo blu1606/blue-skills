@@ -7,7 +7,7 @@ không kéo dài bằng kiến thức ngoài nguồn, recap, hay câu chữ chun
 ## Ngân sách từ theo loại section
 
 Đếm **prose dành cho người học**; không tính YAML, heading, URL, code fence,
-bảng, checklist hoặc khối `:::reflect`.
+bảng, checklist, chart, diagram, image hoặc video widget.
 
 | Loại section `##` | Số từ mục tiêu | Khi dùng |
 | --- | ---: | --- |

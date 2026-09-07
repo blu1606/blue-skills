@@ -111,32 +111,23 @@ full name and MSSV. Preserve `DAYXX` as the required naming pattern unless the
 owner supplies a more specific confirmed Day value. Do not invent member names,
 MSSVs, a GitHub link, or a submission destination.
 
-## Portable constructs
+## Portable Markdown and production Codelabs widgets
 
-Use headings, paragraphs, bullets, checklists, blockquotes, images, tables,
-ordinary fenced code, optional `hint-*` fenced code, and these content blocks
-sparingly:
+Use headings, paragraphs, bullets, blockquotes, standard task lists, images,
+tables, ordinary fenced code, and optional `hint-*` fences when they make the
+next learner action clearer. Do not add any of these merely as decoration.
 
-```md
-:::goal{title="Câu hỏi hoặc đầu ra của phần này"}
-...
-:::
+For a production Codelab, the only extended directives are `callout`,
+`checklist`, `chart`, `code-tabs`, `repository`, `image`, `video`, and
+`diagram`. They are authored in the existing Markdown field and rendered by the
+same `ProseMarkdown` path in the learner reader, authoring preview, and Studio
+gallery. The selected frontend's `docs/codelabs-markdown.md` is the exact
+grammar authority; `reader-blocks.md` explains component purpose, placement,
+and recommended content size.
 
-:::decision{title="Lựa chọn cần hiểu"}
-...
-:::
-
-:::caution{title="Rủi ro cần tránh"}
-...
-:::
-
-:::checkpoint{title="Dấu hiệu có thể sang bước tiếp theo"}
-...
-:::
-```
-
-Use a block only when its title and body identify a real concept, decision,
-risk, or verification signal. `:::reflect` remains for one answerable learner
-reflection. Do not rely on raw HTML, JSX, custom CSS, nested directives,
-hidden answer keys, or `<details>`/`<summary>` dropdowns: raw HTML is not
-rendered by the Markdown reader.
+Do not use legacy directives such as `goal`, `decision`, `caution`,
+`checkpoint`, or `reflect`. Do not use raw HTML, JSX, custom CSS, nested
+directives, hidden answer keys, or `<details>`/`<summary>` dropdowns. Gallery
+source/preview controls, copy buttons, labels, and cards belong to product UI,
+never learner Markdown. Unsupported or malformed directives remain readable
+source instead of a broken learner widget.

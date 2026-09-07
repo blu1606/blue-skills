@@ -131,11 +131,23 @@
       "name": "technical_section_uses_scan_friendly_reader_structure",
       "prompt": "Brief đã chốt: Lab Day 21 giải thích LoRA, lợi ích, giới hạn, matched_rank() và resolve_target_modules() trước khi chạy NB3. Viết section kỹ thuật cho người mới.",
       "assertions": [
-        "Uses a short supported goal callout and H3 headings that separate the learner question, concept, benefits or limits, and repository connection",
+        "Uses ordinary H3 headings that separate the learner question, concept, benefits or limits, and repository connection",
         "Uses glossary inline for a term whose definition affects the learner decision",
-        "Uses a supported decision, caution, or checkpoint callout only for a real source-grounded choice, risk, or verification signal",
+        "Uses a supported callout or local checklist only for a real source-grounded choice, risk, readiness, or verification signal",
         "Uses a table or list only where it makes a comparison or independent facts easier to scan",
-        "Does not use raw HTML details/summary or fake a collapsible Markdown dropdown"
+        "Does not use legacy directives, raw HTML details/summary, or fake a collapsible Markdown dropdown"
+      ]
+    },
+    {
+      "name": "codelabs_widgets_follow_pedagogical_roles",
+      "prompt": "Brief đã chốt: Lab Day 07 has Windows and uv setup paths, a confirmed starter repository, a readiness check, a three-step request flow, and two numeric retrieval results to compare. Draft the preparation and explanation sections.",
+      "assertions": [
+        "Uses code-tabs only for the equivalent setup variants and keeps shared explanation outside the tabs",
+        "Places a repository card before clone or run instructions and does not invent repository variants",
+        "Uses a 3–7 item local checklist for readiness rather than persistent learner progress",
+        "Uses a Mermaid diagram only for the request flow and a bar chart only for the numeric comparison",
+        "Keeps gallery source/preview controls and card chrome out of learner Markdown",
+        "Uses only callout, checklist, chart, code-tabs, repository, image, video, or diagram directives and no legacy directives"
       ]
     },
     {

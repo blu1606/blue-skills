@@ -39,6 +39,8 @@ policies, credentials, or facts that the course owner did not provide.
    when the user explicitly supplied every material fact and asked to draft now.
 7. Read `references/markdown-contract.md`,
    `references/reader-blocks.md`, and `references/step-depth-contract.md`.
+   When authoring a production Codelab, also read the selected frontend's
+   `docs/codelabs-markdown.md`; it is the exact widget grammar authority.
    Write the Lab in Vietnamese with full diacritics unless another language is
    requested. Preserve supplied wording for official names, URLs, commands,
    and rubric criteria.
@@ -78,6 +80,13 @@ policies, credentials, or facts that the course owner did not provide.
   useful, source-grounded action or small reference after a meaningful attempt;
   omit it when prose, a command, an artifact, or a table explains the decision
   better.
+- For a Codelab, keep long-form content in the existing Markdown field and use
+  only the v1 widgets defined by `docs/codelabs-markdown.md`: `callout`,
+  `checklist`, `chart`, `code-tabs`, `repository`, `image`, `video`, and
+  `diagram`. Choose them by the learning purpose, placement, and content budget
+  in `reader-blocks.md`; do not use legacy directives or create a second
+  renderer. Gallery source/preview tabs, copy controls, and card chrome are
+  product UI, never learner Markdown.
 - When the owner supplies a GitHub Lab link, preserve that exact link in the
   learner-facing Lab and place it in the opening/preparation flow before a
   learner is asked to install, clone, or run the repository. Do not replace it
@@ -109,8 +118,9 @@ policies, credentials, or facts that the course owner did not provide.
   reviewing a Lab.
 - `references/markdown-contract.md` — VLearn importer contract, YAML template,
   and metadata/body consistency rules. Read before producing Markdown.
-- `references/reader-blocks.md` — reader-supported callouts, glossary, tables,
-  diagrams, hints, and their purpose. Read before choosing presentation blocks.
+- `references/reader-blocks.md` — Codelabs component purpose, placement, text
+  budget, safe grammar, and ordinary Markdown guidance. Read before choosing a
+  presentation component.
 - `references/anti-slop-quality-gates.md` — specificity and source-faithfulness
   checks plus a minimal-revision review mode. Read before returning a draft.
 - `references/github-source-ingestion.md` — safe raw GitHub then `gh api`

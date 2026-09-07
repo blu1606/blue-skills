@@ -46,21 +46,23 @@ Mỗi section `##` là một chặng đọc. Đừng biến chặng đó thành 
 dù nội dung có chính xác. Khi section có khái niệm, quyết định hoặc evidence
 quan trọng, dùng nhịp sau nếu nguồn cung cấp đủ dữ kiện:
 
-1. Mở bằng `:::goal{title="..."}` ngắn, nêu câu hỏi hoặc đầu ra của chặng.
+1. Mở bằng 1–3 câu nêu câu hỏi hoặc đầu ra của chặng; dùng `:::callout` chỉ khi
+   một cảnh báo, lựa chọn hoặc diễn giải cần nổi bật.
 2. Tách các ý lớn bằng `###` có tên theo câu hỏi người học đang có, chẳng hạn
    `### Vậy LoRA là gì?`, `### Lợi ích và giới hạn`, hoặc
    `### Ứng với code trong repository`.
-3. Dùng `:::decision`, `:::caution` hoặc `:::checkpoint` cho một lựa chọn,
-   rủi ro, hay tín hiệu pass thật sự cần nổi bật. Dùng glossary inline ở lần
-   đầu một thuật ngữ quyết định hành động.
+3. Dùng `:::callout` hoặc `:::checklist` cho một lựa chọn, rủi ro, readiness,
+   hay tín hiệu pass thật sự cần nổi bật. Dùng glossary inline ở lần đầu một
+   thuật ngữ quyết định hành động.
 4. Dùng bảng cho so sánh thật, bullet cho các ý độc lập, và code fence cho
    lệnh/cấu hình cần sao chép chính xác. Kết thúc bằng checkpoint và một cầu
    nối có thật sang bước tiếp theo.
 
 Các block là **nhịp đọc**, không phải trang trí. Không cần nhồi đủ mọi loại
 block vào một section. Nếu một đoạn ngắn, rõ và không có lựa chọn/rủi ro cần
-phân biệt, prose thường tốt hơn một card. Không tạo raw HTML `<details>` hay
-dropdown giả: reader không render raw HTML trong Markdown.
+phân biệt, prose thường tốt hơn một card. Chỉ dùng Codelabs widgets có trong
+`reader-blocks.md`; không dùng legacy directive hay raw HTML `<details>`/dropdown
+giả vì reader không render raw HTML trong Markdown.
 
 ## Code mẫu là phương án, không phải nghĩa vụ
 
